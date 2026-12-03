@@ -152,7 +152,10 @@ me.<span class="c-fn">build</span>(<span class="c-str">"algo que escale"</span>)
               <strong>5 años y 7 meses en Mercado Libre</strong>, diagnosticando incidentes en producción
               sobre una arquitectura de microservicios y construyendo herramientas internas en
               <strong>Go</strong> y <strong>Python</strong>. Entre ellas hay un backend que registra el
-              historial de cambios de estado (redujo un 50% el tiempo de análisis de errores) y un
+              historial de cambios de estado (redujo un 50% el tiempo de análisis de errores), un
+              <strong>analizador de despliegues</strong> con 2 microservicios en Go comunicados por una cola de
+              mensajes, que compara los errores 4xx/5xx de cada deploy contra una línea base y sugiere
+              rollback (detecta un deploy defectuoso en ~5 minutos), y un
               <strong>asistente con IA basado en RAG</strong> que interpreta la consulta, genera el ticket
               y lo deriva al equipo correcto (mejoró un 60% la categorización).
             </p>
